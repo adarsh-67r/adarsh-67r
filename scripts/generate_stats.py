@@ -21,7 +21,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
   }
 }
 """
-LIGHT = dict(data="#6e7681", emph="#424a53", dim="#8c959f", rule="#d8dee4", surface="#ffffff")
+LIGHT = dict(data="#205397", emph="#070e16", dim="#51545b", rule="#d4dbe5", surface="#ffffff")
 DARK = dict(data="#a2c9fd", emph="#f4f6fa", dim="#8d9199", rule="#1c2633", surface="#0d1117")
 MONO = "JBMono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
